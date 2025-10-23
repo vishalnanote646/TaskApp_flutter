@@ -179,7 +179,7 @@ class _homemain extends State<Homepage> {
                                 padding: const EdgeInsets.all(2),
                                 child: Image.network(item, fit: BoxFit.cover),
                               ),
-                            );
+                            );``
                           }).toList(),
                           options: CarouselOptions(
                             viewportFraction: 0.7,
